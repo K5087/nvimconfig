@@ -35,7 +35,12 @@ return {
 	end,
 	keys = {
 		-- 查找文件
-		{ "<leader>ff", "<cmd>Telescope find_files initial_mode=insert<CR>", desc = "Find files" },
+		{ "<leader>ff", "<cmd>Telescope find_files<CR>", desc = "Find files" },
+		{
+			"<leader>fw",
+			"<cmd>Telescope lsp_dynamic_workspace_symbols<CR>",
+			desc = "Find LSP symbols",
+		},
 
 		-- 查找文件（仅包含 CMake 目标所直接包含的源和头文件）
 		{
