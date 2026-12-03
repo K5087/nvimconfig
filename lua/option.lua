@@ -1,4 +1,4 @@
-local opt = vim.opt
+local opt = vim.o
 
 -- leader键
 vim.g.mapleader = " "
@@ -29,7 +29,7 @@ opt.shiftwidth = 0
 opt.autoread = true
 
 -- 新建文件使用lf作为换行符号
-opt.fileformats = { "unix", "dos" }
+opt.fileformats = "unix,dos"
 
 -- 禁止创建交换文件
 opt.swapfile = false
@@ -46,10 +46,10 @@ opt.smartcase = true
 -- opt.hlsearch = false
 
 -- 替换fold char
-opt.fillchars = { foldopen = " ", foldclose = " ", fold = " ", foldsep = " ", diff = "╱", eob = " " }
+vim.opt.fillchars = { foldopen = " ", foldclose = " ", fold = " ", foldsep = " ", diff = "╱", eob = " " }
 
--- 将vim设置为24位颜色
-opt.termguicolors = true
+-- 将vim设置为24位颜色(已在主题插件中设置)
+-- opt.termguicolors = true
 
 -- 将shell设置为nushell
 -- if vim.fn.executable("nu") then
